@@ -9,7 +9,12 @@ const TestUIPage = () => (
 				<p className="bg-red-500">Hello</p>
 			</FieldGroup>
 
-			<div className="grid grid-cols-2 sm:flex"></div>
+			{/* reproducible */}
+			<div className="grid sm:flex"></div>
+
+			{/* non reproducible */}
+			{/* <div className="grid"></div>
+			<div className="flex"></div> */}
 		</FieldSet>
 	</form>
 );

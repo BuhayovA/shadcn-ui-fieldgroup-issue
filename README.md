@@ -1,6 +1,6 @@
 # FieldGroup + Form Bug Reproduction
 
-Minimal reproduction of a bug where `FieldGroup` content disappears inside a `Form` (`<fieldset>`) when the viewport is resized. The issue is caused by the conflict between `<fieldset>` and CSS Container Queries (`@container/field-group`).
+Minimal reproduction of a bug where <fieldset> blocks the recalculation of CSS Container Queries (@container/field-group) on viewport resize if it contains an element that changes its display mode at a breakpoint (for example, grid → sm:flex or an other condition).
 
 ## How to Reproduce
 
